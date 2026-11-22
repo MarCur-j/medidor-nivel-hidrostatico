@@ -1,0 +1,31 @@
+# --- Proteus (archivos temporales y copias de seguridad) ---
+*.pdsbak
+*.pdsprj.bak
+*.workspace
+*.pdsclip
+Project Backups/
+Last Loaded*.*
+*.bak
+
+# --- Arduino / compilación ---
+build/
+*.elf
+*.bin
+*.hex
+*.map
+.vscode/
+.pio/
+
+# --- Archivos temporales de Office ---
+~$*
+*.tmp
+
+# --- Sistema operativo ---
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- Videos pesados (subirlos a Drive/YouTube y enlazar en el README) ---
+*.mp4
+*.mov
+*.avi
