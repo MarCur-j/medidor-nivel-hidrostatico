@@ -62,7 +62,7 @@ Transmisor de nivel basado en presión hidrostática con **dos tomas de presión
 │   └── img/                                   Fotos del prototipo, esquemático y PCB
 ├── firmware/
 │   ├── v1/medidor_nivel/                      Firmware del prototipo V1 (ADC interno del ESP32)
-│   └── v2/Transmisor_nivel/                   Firmware definitivo (ADS1115, MCP4725, OLED, 2 modos)
+│   └── v2_final/Transmisor_nivel/                 Firmware definitivo (ADS1115, MCP4725, OLED, 2 modos)
 └── hardware/
     ├── kicad/                                 Proyecto KiCad 7 (esquemático + PCB de una cara) y BOM
     └── fabricacion_1_cara/                    Gerber, taladros, PDF para planchado, plano de montaje y puentes
