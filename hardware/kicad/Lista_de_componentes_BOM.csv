@@ -1,0 +1,50 @@
+﻿Cantidad,Referencias,Valor,Huella KiCad
+1,C1,100uF/25V,Capacitor_THT:CP_Radial_D8.0mm_P3.50mm
+15,C10 C11 C12 C13 C15 C16 C17 C18 C19 C2 C20 C4 C5 C6 C7,100nF,Capacitor_THT:C_Disc_D3.0mm_W2.0mm_P2.50mm
+1,C3,1000uF/25V,Capacitor_THT:CP_Radial_D10.0mm_P5.00mm
+1,C8,1uF,Capacitor_THT:C_Disc_D3.0mm_W2.0mm_P2.50mm
+3,C14 C21 C9,10uF/16V,Capacitor_THT:CP_Radial_D5.0mm_P2.00mm
+4,D1 D14 D15 D8,1N4744A (15V),Diode_THT:D_DO-41_SOD81_P7.62mm_Horizontal
+1,D2,LED verde,LED_THT:LED_D5.0mm
+1,D3,LED rojo,LED_THT:LED_D5.0mm
+5,D10 D11 D12 D13 D4,1N4148,Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal
+3,D5 D7 D9,1N5819,Diode_THT:D_DO-41_SOD81_P7.62mm_Horizontal
+1,D6,1N4742A (12V),Diode_THT:D_DO-41_SOD81_P7.62mm_Horizontal
+1,F1,PTC 0.5A,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical
+1,J1,Entrada 12V DC,"TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal"
+1,J2,"Salida lazo (1 12V_P, 2 IOUT)","TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal"
+1,J3,MPX5010 (1 Vout 2 GND 3 Vs),Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical
+1,J4,MPX10DP (1 GND 2 +Vout 3 Vs 4 -Vout),Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical
+1,J5,DS18B20 (1 GND 2 DQ 3 VDD),Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical
+1,JP1,JP1 (mA),Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical
+1,JP2,JP2 carga 250R,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical
+1,L1,220uH 1.5A,Inductor_THT:L_Radial_D10.0mm_P5.00mm_Fastron_07P
+1,Q1,IRF9540N,Package_TO_SOT_THT:TO-220-3_Vertical
+1,Q2,BS170,Package_TO_SOT_THT:TO-92_Inline_Wide
+10,R1 R16 R17 R18 R20 R23 R4 R6 R8 R9,1k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal
+1,R10,4.7M,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal
+2,R11 R13,20k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal
+2,R12 R14,15.8k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal
+1,R15,10k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal
+1,R2,100,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal
+1,R22,100 0.1%,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal
+1,R24,250,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal
+3,R25 R26 R27,4.7k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal
+2,R21 R3,100k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal
+1,R5,3.09k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal
+1,R7,62k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal
+1,SW1,SW1 modo,Button_Switch_THT:SW_PUSH_6mm
+1,TP1,TP1,TestPoint:TestPoint_THTPad_D2.0mm_Drill1.0mm
+1,TP11,TP11,TestPoint:TestPoint_THTPad_D2.0mm_Drill1.0mm
+1,TP2,TP2,TestPoint:TestPoint_THTPad_D2.0mm_Drill1.0mm
+1,TP5,TP5,TestPoint:TestPoint_THTPad_D2.0mm_Drill1.0mm
+1,TP6,TP6,TestPoint:TestPoint_THTPad_D2.0mm_Drill1.0mm
+1,TP7,TP7,TestPoint:TestPoint_THTPad_D2.0mm_Drill1.0mm
+1,TP8,TP8,TestPoint:TestPoint_THTPad_D2.0mm_Drill1.0mm
+1,U1,LM2576HV-ADJ,Package_TO_SOT_THT:TO-220-5_P3.4x3.7mm_StaggerOdd_Lead3.8mm_Vertical
+1,U10,ESP32 DevKit (der.),Connector_PinSocket_2.54mm:PinSocket_1x15_P2.54mm_Vertical
+2,U3 U5,MCP6002,Package_DIP:DIP-8_W7.62mm
+1,U6,ADS1115 (0x48),Connector_PinSocket_2.54mm:PinSocket_1x10_P2.54mm_Vertical
+1,U7,MCP4725,Connector_PinSocket_2.54mm:PinSocket_1x06_P2.54mm_Vertical
+1,U8,OLED I2C,Connector_PinSocket_2.54mm:PinSocket_1x04_P2.54mm_Vertical
+1,U9,ESP32 DevKit (izq.),Connector_PinSocket_2.54mm:PinSocket_1x15_P2.54mm_Vertical

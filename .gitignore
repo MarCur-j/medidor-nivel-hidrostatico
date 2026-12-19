@@ -29,3 +29,13 @@ desktop.ini
 *.mp4
 *.mov
 *.avi
+
+# --- KiCad (preferencias locales, copias y bloqueos) ---
+*.kicad_prl
+*-backups/
+*.kicad_sch-bak
+*.kicad_pcb-bak
+*.bck
+_autosave-*
+~*.lck
+fp-info-cache
